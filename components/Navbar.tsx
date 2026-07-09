@@ -67,6 +67,21 @@ export default function Navbar() {
             >
               Aangan
             </span>
+            <span
+              style={{
+                fontFamily: "var(--font-cormorant)",
+                fontStyle: "italic",
+                fontSize: "12px",
+                letterSpacing: "0.04em",
+                opacity: 0.45,
+                color: "inherit",
+                lineHeight: 1,
+                marginTop: "6px",
+                userSelect: "none",
+              }}
+            >
+              by Abhinav
+            </span>
           </Link>
 
           {/* Desktop Links */}
