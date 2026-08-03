@@ -63,7 +63,7 @@ export default function RootLayout({
               description:
                 "Luxury real estate curated for those who understand the difference between a house and a home.",
               url: "https://aangan.homes",
-              telephone: "+91-63067606xx",
+              telephone: "+91-6306760639",
               email: "abhinav19090@gmail.com",
               address: {
                 "@type": "PostalAddress",
